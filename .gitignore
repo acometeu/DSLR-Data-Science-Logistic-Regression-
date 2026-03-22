@@ -1,0 +1,6 @@
+*.csv
+virtualEnv
+__pycache__
+*.png
+*.txt
+!requirements.txt
